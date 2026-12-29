@@ -1,0 +1,6 @@
+{
+  // The public demo: static files only, no server code.
+  "name": "holiday-rental-crm",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "dist-demo" }
+}

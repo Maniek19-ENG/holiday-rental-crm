@@ -1,0 +1,39 @@
+{
+  "name": "holiday-rental-crm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "build": "tsc && vite build",
+    "build:server": "tsc && vite build --mode server",
+    "build:single": "vite build --mode single",
+    "dev:server": "npm run build:server && wrangler dev",
+    "deploy:demo": "npm test && npm run build && wrangler deploy --config wrangler.demo.jsonc",
+    "deploy:server": "npm test && npm run build:server && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/public-sans": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261227.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "sql.js": "^1.17.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}
